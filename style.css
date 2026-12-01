@@ -45,3 +45,20 @@
     min-height:300px !important;
   }
 }
+
+
+/* Navigation appearance and accessibility controls */
+.site-controls{display:flex;align-items:center;gap:8px;margin-left:4px}
+.control-btn{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:9px 12px;border-radius:20px;font:700 10px var(--mono);cursor:pointer;white-space:nowrap;transition:.2s}
+.control-btn:hover{border-color:var(--cyan);color:var(--cyan)}
+html[data-theme="light"]{--bg:#f4f7fc;--panel:#ffffff;--panel2:#eaf0f8;--text:#17243a;--muted:#596981;--blue:#2866bd;--cyan:#087f88;--line:rgba(33,58,92,.18)}
+html[data-theme="light"] .header{background:rgba(244,247,252,.9)}
+html[data-theme="light"] .about-section,html[data-theme="light"] .projects-section{background:#eaf0f8}
+html[data-theme="light"] .hero-card,html[data-theme="light"] .project-card,html[data-theme="light"] .skill-card{background:#fff}
+html[data-theme="light"] .float-tag{background:#fff;color:#24527b}
+html[data-theme="light"] .nav{color:#596981}
+html[data-theme="light"] .nav .nav-contact{color:var(--text)}
+html[data-theme="light"] .contact-section{background:linear-gradient(125deg,#e6eef9,#f4f7fc 70%)}
+html[data-theme="light"] .nav{background-color:transparent}
+@media(max-width:850px){.site-controls{margin:8px 0 0}.nav.open .site-controls{display:flex}}
+@media(max-width:600px){.nav.open{align-items:flex-start}.site-controls{margin-top:4px}.control-btn{padding:10px 13px}}
