@@ -18,3 +18,30 @@
   .hero-art{height:430px}
   .avatar{height:250px;margin:12px 0 16px}
 }
+
+
+/* Final portrait fix: preserve the complete original photo */
+.hero-card .avatar{
+  height:360px !important;
+  min-height:360px !important;
+  background:#10182b !important;
+  overflow:hidden;
+}
+.hero-card .avatar img{
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  max-width:100% !important;
+  object-fit:contain !important;
+  object-position:center center !important;
+}
+.hero-card .avatar:before,
+.hero-card .avatar:after{display:none !important}
+.hero-card .avatar .avatar-spark{display:none !important}
+@media(max-width:600px){
+  .hero-art{height:500px !important}
+  .hero-card .avatar{
+    height:300px !important;
+    min-height:300px !important;
+  }
+}
