@@ -62,3 +62,34 @@ html[data-theme="light"] .contact-section{background:linear-gradient(125deg,#e6e
 html[data-theme="light"] .nav{background-color:transparent}
 @media(max-width:850px){.site-controls{margin:8px 0 0}.nav.open .site-controls{display:flex}}
 @media(max-width:600px){.nav.open{align-items:flex-start}.site-controls{margin-top:4px}.control-btn{padding:10px 13px}}
+
+
+/* Reliable light theme: recolor fixed dark surfaces as well as CSS variables */
+html[data-theme="light"] body { background: var(--bg); color: var(--text); }
+html[data-theme="light"] .header { background: rgba(244,247,252,.94); }
+html[data-theme="light"] .nav { color: var(--muted); }
+html[data-theme="light"] .nav .nav-contact { color: var(--text); }
+html[data-theme="light"] .nav.open { background: #f4f7fc; }
+html[data-theme="light"] .about-section,
+html[data-theme="light"] .projects-section { background: #eaf0f8; }
+html[data-theme="light"] .skills-section,
+html[data-theme="light"] .journey-section { background: #f4f7fc; }
+html[data-theme="light"] .skill-card,
+html[data-theme="light"] .project-card { background: #fff; border-color: rgba(33,58,92,.18); }
+html[data-theme="light"] .hero-card { background: linear-gradient(145deg,#fff,#eaf0f8); color: #17243a; }
+html[data-theme="light"] .hero-card-name,
+html[data-theme="light"] .project-info h3,
+html[data-theme="light"] .skill-card h3,
+html[data-theme="light"] .timeline h3 { color: #17243a; }
+html[data-theme="light"] .hero-card-role,
+html[data-theme="light"] .card-top,
+html[data-theme="light"] .card-bottom { color: #087f88; }
+html[data-theme="light"] .contact-section { background: linear-gradient(125deg,#e6eef9,#f4f7fc 70%); }
+html[data-theme="light"] .footer { background: #eaf0f8; color: #596981; }
+html[data-theme="light"] .button.ghost { color: var(--text); }
+html[data-theme="light"] .project-note,
+html[data-theme="light"] .stat span,
+html[data-theme="light"] .about-signature span { color: #596981; }
+.site-controls { flex-shrink: 0; }
+.control-btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 3px; }
+@media(max-width:850px) { .nav { gap: 18px; } .site-controls { flex-wrap: wrap; } }
